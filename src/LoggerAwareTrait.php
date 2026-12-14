@@ -21,7 +21,7 @@ trait LoggerAwareTrait
     /**
      * Sets the logger
      */
-    public function setLogger(LoggerInterface $logger = null): void
+    public function setLogger(?LoggerInterface $logger = null): void
     {
         if ($logger == null) {
             $logger = new NullLogger();
