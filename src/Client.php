@@ -132,7 +132,7 @@ class Client implements ClientInterface, BatchClientInterface
      * @param LoggerInterface $logger Sets a optional logger
      * @throws Exception
      */
-    public function __construct($username, $apiPassword, $apiKey, LoggerInterface $logger = null)
+    public function __construct($username, $apiPassword, $apiKey, ?LoggerInterface $logger = null)
     {
         $this->client = new CustomClient([
             'base_uri' => $this->endpoint,

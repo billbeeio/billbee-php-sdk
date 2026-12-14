@@ -46,7 +46,7 @@ class ProductsEndpoint
      * @throws QuotaExceededException If the maximum number of calls per second exceeded
      * @throws Exception If the response cannot be parsed
      */
-    public function getProducts($page = 1, $pageSize = 50, DateTime $minCreatedAt = null)
+    public function getProducts($page = 1, $pageSize = 50, ?DateTime $minCreatedAt = null)
     {
         $query = [
             'page' => max(1, $page),

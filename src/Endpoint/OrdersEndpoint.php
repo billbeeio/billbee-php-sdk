@@ -37,7 +37,7 @@ class OrdersEndpoint
     public function __construct(
         ClientInterface $client,
         SerializerInterface $serializer,
-        LoggerInterface $logger = null
+        ?LoggerInterface $logger = null
     ) {
         $this->client = $client;
         $this->serializer = $serializer;
@@ -70,14 +70,14 @@ class OrdersEndpoint
     public function getOrders(
         $page = 1,
         $pageSize = 50,
-        DateTimeInterface $minOrderDate = null,
-        DateTimeInterface $maxOrderDate = null,
+        ?DateTimeInterface $minOrderDate = null,
+        ?DateTimeInterface $maxOrderDate = null,
         array $shopId = [],
         array $orderStateId = [],
         array $tag = [],
         $minimumOrderId = null,
-        DateTimeInterface $modifiedAtMin = null,
-        DateTimeInterface $modifiedAtMax = null,
+        ?DateTimeInterface $modifiedAtMin = null,
+        ?DateTimeInterface $modifiedAtMax = null,
         $articleTitleSource = Type\ArticleSource::ORDER_POSITION,
         $excludeTags = false
     ) {
